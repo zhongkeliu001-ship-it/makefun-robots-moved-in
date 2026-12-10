@@ -4,6 +4,13 @@ Stdlib only. The output directory defaults to /output (the grader's
 sandbox) and can be overridden with MAKEFUN_OUTPUT_DIR for local runs.
 """
 
+# This script has a single job: hand the grader one funny line about
+# robots settling into everyday chores. The joke lives here as one fixed
+# string, the output folder comes from the environment (falling back to
+# the grader's /output), and the program writes that line plus a newline
+# into entry.txt. Nothing is computed or randomised, so the file it
+# produces is identical on every run.
+
 import os
 
 JOKE = (
